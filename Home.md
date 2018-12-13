@@ -10,5 +10,11 @@ Welcome to the WebApiBoilerPlate wiki!
 # Business Service layer
 * Middle layer that sits between the API layer and the Database access layer.
 * All business logic needs to go in here
+* UnitOfWork pattern used to wrap a single business transaction
 * Automapper used to map Database models to DTO (Data transfer) models
 * Separate Unit tests project
+
+# Database layer
+* Entity Framework Code first Migrations used to initialize and update the database.
+* Repository pattern along with UnitOfWork gives the consumer (Business layer) complete control of the transactions
+* Separate project for Database integration tests. (A new db is created, tests are run and the db gets delete every time)

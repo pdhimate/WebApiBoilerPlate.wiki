@@ -1,4 +1,4 @@
-Welcome to the WebApiBoilerPlate wiki!
+# WebApiBoilerPlate wiki!
 This project aims to become a template project that gets you started right away with a complete secure backend. Below are some key design and architectural insights to help you under the code. Please read them once before diving into the code.
 
 # Api layer (host)

@@ -1,4 +1,5 @@
 Welcome to the WebApiBoilerPlate wiki!
+This project aims to become a template project that gets you started right away with a complete secure backend. Below are some key design and architectural insights to help you under the code. Please read them once before diving into the code.
 
 # Api layer (host)
 * Web Api secured with OAuth2 using a custom OAuth server with few tweaks. Each API route is secured by role based Auth.

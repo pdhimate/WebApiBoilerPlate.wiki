@@ -19,3 +19,8 @@ This project aims to become a template project that gets you started right away 
 * Entity Framework Code first Migrations used to initialize and update the database.
 * Repository pattern along with UnitOfWork gives the consumer (Business layer) complete control of the transactions
 * Separate project for Database integration tests. (A new db is created, tests are run and the db gets delete every time)
+
+# Getting started
+Search for **"your** from Visual Studio and a list of places where you need to enter you valid email Id, data base connection and so on shows up. Make those replacements. 
+Restore the Nuget packages and press F5
+Open up the **https://yourhost.com/help** page to see the documentation for the API. You can also use the Test button to make API calls but I personally find using Postman more convenient.

@@ -1,5 +1,5 @@
 # WebApiBoilerPlate wiki!
-This project aims to become a template project that gets you started right away with a complete secure backend. Below are some key design and architectural insights to help you under the code. Please read them once before diving into the code.
+This project aims to become a template project that gets you started right away with a complete and secure backend. Below are some key design and architectural insights to help you under the code. Please read them once before diving into the code.
 
 # Api layer (host)
 * Web Api secured with OAuth2 using a custom OAuth server with few tweaks. Each API route is secured by role based Auth.
@@ -24,3 +24,7 @@ This project aims to become a template project that gets you started right away 
 * Search for **"your** from Visual Studio and a list of places where you need to enter you valid email Id, database connection and so on shows up. **"your** is the placeholder that I have used. Make those replacements. 
 * Restore the Nuget packages and press F5
 * Open up the **https://yourhost.com/help** page to see the documentation for the API. You can also use the Test button to make API calls but I personally find using Postman more convenient.
+
+# Note
+* My private repositories hold a more accomplished version of this project which includes Azure Web Jobs, Azure Blobs, CosmosDb connections (using repositories under unit of work). Plus all of that gets deployed to Azure App Service with every check-in which is quality controlled by a Gated-checkin on VSTS (Visual Studio team services).
+* I will try and add those components (at least the demos) in this repo moving forward

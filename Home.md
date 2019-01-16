@@ -1,7 +1,7 @@
 # WebApiBoilerPlate wiki!
 This project aims to become a template project that gets you started right away with a complete and secure backend. Below are some key design and architectural insights to help you under the code. Please read them once before diving into the code.
 
-# Api layer (host)
+# Api layer (Asp.Net Web API)
 * Web Api secured with OAuth2 using a custom OAuth server with few tweaks. Each API route is secured by role based Auth.
 * Automatically generated API documentation/help page which uses the Summary of each controller/class to generate the API documentation. It also features a TEST API button.
 * Throttling to prevent DOS attacks to some extent
@@ -15,7 +15,7 @@ This project aims to become a template project that gets you started right away 
 * Automapper used to map Database models to DTO (Data transfer) models
 * Separate Unit tests project
 
-# Database layer
+# Database layer (SQL server and CosmosDb)
 * Entity Framework Code first Migrations used to initialize and update the databases (SQL server and CosmosDb).
 * Repository pattern along with UnitOfWork gives the consumer (Business layer) complete control of the transactions (except for CosmosDb transactions)
 * Separate project for Database integration tests. (A new db is created, tests are run and the db gets delete every time)

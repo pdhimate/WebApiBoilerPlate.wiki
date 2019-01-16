@@ -24,6 +24,7 @@ This project aims to become a template project that gets you started right away 
 * Search for **"your** from Visual Studio and a list of places where you need to enter you valid email Id, database connection and so on shows up. **"your** is the placeholder that I have used. Make those replacements. 
 * Restore the Nuget packages and press F5
 * Open up the **https://yourhost.com/help** page to see the documentation for the API. You can also use the Test button to make API calls but I personally find using Postman more convenient.
+* Import the Postman samples from [here](https://github.com/pdhimate/WebApiBoilerPlate/tree/master/Postman%20samples)
 
 # Note
 * My private repositories hold a more accomplished version of this project which includes Azure Web Jobs, Azure Blobs, CosmosDb connections (using repositories under unit of work). Plus all of that gets deployed to Azure App Service with every check-in which is quality controlled by a Gated-checkin on VSTS (Visual Studio team services).

@@ -16,8 +16,8 @@ This project aims to become a template project that gets you started right away 
 * Separate Unit tests project
 
 # Database layer
-* Entity Framework Code first Migrations used to initialize and update the database.
-* Repository pattern along with UnitOfWork gives the consumer (Business layer) complete control of the transactions
+* Entity Framework Code first Migrations used to initialize and update the databases (SQL server and CosmosDb).
+* Repository pattern along with UnitOfWork gives the consumer (Business layer) complete control of the transactions (except for CosmosDb transactions)
 * Separate project for Database integration tests. (A new db is created, tests are run and the db gets delete every time)
 
 # Getting started
